@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Online Shopping</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Shop<span>Ease.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button class="cart-btn" id="cartButton">
+                🛒 Cart <span id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">YOUR EVERYDAY SHOPPING DESTINATION</p>
+                <h1>Discover Your<br>Next Favorite Thing.</h1>
+                <p>Explore amazing products at great prices.
+                   Shopping made simple, easy and enjoyable.</p>
+                <a href="#products" class="shop-btn">Shop Now →</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800"
+                     alt="Online shopping">
+            </div>
+        </section>
+
+        <section class="categories" id="categories">
+            <h2>Shop by Category</h2>
+            <div class="category-list">
+                <div class="category-card">👕<h3>Fashion</h3></div>
+                <div class="category-card">📱<h3>Electronics</h3></div>
+                <div class="category-card">⌚<h3>Accessories</h3></div>
+                <div class="category-card">🏠<h3>Home</h3></div>
+            </div>
+        </section>
+
+        <section class="products" id="products">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">OUR COLLECTION</p>
+                    <h2>Featured Products</h2>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Red sneakers">
+                    <div class="product-info">
+                        <p class="category-name">Fashion</p>
+                        <h3>Classic Sneakers</h3>
+                        <p class="price">₹1,499</p>
+                        <button class="add-btn" data-name="Classic Sneakers" data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphones">
+                    <div class="product-info">
+                        <p class="category-name">Electronics</p>
+                        <h3>Wireless Headphones</h3>
+                        <p class="price">₹2,499</p>
+                        <button class="add-btn" data-name="Wireless Headphones" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                    <div class="product-info">
+                        <p class="category-name">Accessories</p>
+                        <h3>Premium Watch</h3>
+                        <p class="price">₹1,999</p>
+                        <button class="add-btn" data-name="Premium Watch" data-price="1999">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500" alt="Camera">
+                    <div class="product-info">
+                        <p class="category-name">Electronics</p>
+                        <h3>Digital Camera</h3>
+                        <p class="price">₹4,999</p>
+                        <button class="add-btn" data-name="Digital Camera" data-price="4999">Add to Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>Shopping Made Better.</h2>
+            <p>ShopEase brings quality products and a smooth shopping experience together.</p>
+        </section>
+    </main>
+
+    <footer>
+        <h2>ShopEase.</h2>
+        <p>© 2026 ShopEase. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
